@@ -10,7 +10,7 @@ A further description can be found in this [[file:doc/manual.pdf][pdf]].
 
 ** Compilation
 
-   You can compile the program by the cmake utility, providing you have [[https://www.nlnetlabs.nl/projects/ldns/)][ldns]]
+   You can compile the program by the cmake utility, providing you have [[https://www.nlnetlabs.nl/projects/ldns/][ldns]]
    installed.
 
 ** Usage
