@@ -19,15 +19,15 @@ A further description can be found in this [[file:doc/manual.pdf][pdf]].
      ./roughDNS [-m <ip_addr>] [-h] [-p <port#>] [<zonefile1>] [<zonefileX>]
    #+end_src
 
-   - src_sh[:exports code]{-m [--mitm] <ip_address>} \\
+   - ~-m [--mitm] <ip_address>~ \\
      Responds to every A and MX query with the given IP address. This parameter
      simulates the man in the middle attack. Other records are served
      in the standard way.
 
-   - src_sh[:exports code]{-h [--help]} \\
+   - ~-h [--help]~ \\
      Prints out a simple user manual.
 
-   - src_sh[:exports code]{-p [--port] <port number>} \\
+   - ~-p [--port] <port number>~ \\
      The server will bind its socket with the given port number. If not
      specified, the standard port number 53 will be used.
 
