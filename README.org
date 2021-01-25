@@ -2,7 +2,7 @@
 
 A recursive, concurrent DNS server that supports various resource record types
 and runs over UDP on Unix-like systems. It is written in C++ according to
-[[https://www.ietf.org/rfc/rfc1035.txt][RFC-1035]] and [[https://www.ietf.org/rfc/rfc1034.txt][RFC-1034]]. It also supports multiple zone files thanks to [[https://www.nlnetlabs.nl/projects/ldns/)][ldns]].
+[[https://www.ietf.org/rfc/rfc1035.txt][RFC-1035]] and [[https://www.ietf.org/rfc/rfc1034.txt][RFC-1034]]. It also supports multiple zone files thanks to [[https://www.nlnetlabs.nl/projects/ldns/][ldns]].
 
 Supported resource records: A, AAAA, SOA, MX, NS, TXT, PTR and CNAME.
 
